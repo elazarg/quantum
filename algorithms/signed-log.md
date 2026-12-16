@@ -153,5 +153,5 @@ graph in question.
 use an independent recurrence from $Z\,\partial_i(-\log Z)=-\partial_i Z$.
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/signed_log_check.py
+python3 -B algorithms/signed_log_check.py
 ```

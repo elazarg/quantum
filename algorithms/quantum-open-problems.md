@@ -13,7 +13,7 @@ The [stabilizer purity problem](https://lefttosolve.com/physics/p/three-qubit-ma
 asks whether every such state is a mixture of pure stabilizer states.
 This is the three-qubit case of a [conjecture of Liu et al.](https://arxiv.org/abs/2512.16777).
 It is a natural target for the signed Pauli tables of
-[Result 49](../../../RESULTS.md#result-49). Here we must allow all commuting
+[Result 49](../RESULTS.md#result-49). Here we must allow all commuting
 Pauli subgroups. Requiring commutation separately at each site would exclude
 entangled stabilizer states.
 
@@ -103,7 +103,7 @@ one party sum to zero. The correction $|S|$ therefore cancels even when
 parties contain different numbers of qubits. The same random vector $Y$
 works for every term, so the classical inequality applies.
 
-The binary cut matrix also drives [Result 48](../../../RESULTS.md#result-48).
+The binary cut matrix also drives [Result 48](../RESULTS.md#result-48).
 [Gross and Walter](https://arxiv.org/abs/1302.6990) proved the balanced
 inequality principle for stabilizer states. The derivation above allows
 arbitrary weights in one graph basis. Its novelty needs a literature check.
@@ -113,7 +113,7 @@ question above has no such memory.
 
 **Search implication.** Varying even correlated graph-basis weights
 cannot find a violation. One can instead start at an equality case and
-use the controlled-phase perturbations of [Result 52](../../../RESULTS.md#result-52).
+use the controlled-phase perturbations of [Result 52](../RESULTS.md#result-52).
 The entropy variation must be computed separately from the PPT response.
 
 ## 3. How much white noise destroys rank-four PPT entanglement?
@@ -128,7 +128,7 @@ $$
 
 [Qian and Zhang](https://arxiv.org/abs/2611.24473) give a GHZ-diagonal
 example attaining this threshold. For independently dephased bipartite
-graph states on three qubits, [Result 49](../../../RESULTS.md#result-49)
+graph states on three qubits, [Result 49](../RESULTS.md#result-49)
 already gives full separability at zero added noise whenever the color
 test passes. The correlated example shows why extending the certificate
 to arbitrary inputs matters.
@@ -137,7 +137,7 @@ One target is a convex set of certified product mixtures containing the
 white-noise contractions of all admissible states. A separating witness
 for the full product-state hull would give a counterexample. Failure of
 a search restricted to Pauli products would be inconclusive. The local
-argument in [Result 51](../../../RESULTS.md#result-51) relies on a simple
+argument in [Result 51](../RESULTS.md#result-51) relies on a simple
 transposed kernel at an independent-noise threshold, a hypothesis the
 rank-four question does not supply.
 
@@ -146,7 +146,7 @@ rank-four question does not supply.
 * [Schmidt number three for a PPT state on two ququarts](https://lefttosolve.com/physics/p/ppt-state-schmidt-number-three-two-ququarts).
   Group four independently dephased graph qubits into two pairs. Removing
   gates within pairs preserves PPT and Schmidt number for this partition.
-  The crossing graph is bipartite, so [Result 49](../../../RESULTS.md#result-49)
+  The crossing graph is bipartite, so [Result 49](../RESULTS.md#result-49)
   forces Schmidt number one whenever PPT holds. This excludes that family.
 * [Absolute PPT versus absolute separability for two qutrits](https://lefttosolve.com/physics/p/two-qutrit-absolutely-ppt-absolutely-separable).
   Both properties quantify over every global unitary. Our certificates

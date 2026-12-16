@@ -9,7 +9,7 @@ every bipartite subdivision of $K_4$.
 The number of independent cycles of a connected graph is
 $r=|E|-|V|+1$. It cannot increase in a connected subgraph. Thus the
 theorem applies to all the induced blocks needed in the simplex proof and
-can be combined with the other block classes in [Result 49](../../../RESULTS.md#result-49).
+can be combined with the other block classes in [Result 49](../RESULTS.md#result-49).
 
 ## What needs checking
 

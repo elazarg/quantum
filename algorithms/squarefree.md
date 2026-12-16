@@ -567,7 +567,7 @@ of each one after sampling the remaining components. All four block
 classes pass to induced blocks.
 
 **Test and allocation.** Apply the
-[one-vertex capacity rule](../../Networks/algorithms/separator-budget.md)
+[one-vertex capacity rule](separator-budget.md)
 from the leaves of the block incidence forest. At a joint $v$, write
 the two signed sums as $A_i-xB_i$ in its coherence. Both deletions
 must be strictly passing by strict deletion. In that case $B_i$ is
@@ -697,14 +697,14 @@ sampler is a written algorithm. There is no Lean verification.
 ## Checks
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/squarefree_check.py
-python3 -B Applications/QuantumChannels/algorithms/squarefree_families_check.py
-python3 -B Applications/QuantumChannels/algorithms/squarefree_rank3.py
-python3 -B Applications/QuantumChannels/algorithms/squarefree_rank3_check.py
-python3 -B Applications/QuantumChannels/algorithms/squarefree_bundles.py
-python3 -B Applications/QuantumChannels/algorithms/squarefree_bundles_check.py
+python3 -B algorithms/squarefree_check.py
+python3 -B algorithms/squarefree_families_check.py
+python3 -B algorithms/squarefree_rank3.py
+python3 -B algorithms/squarefree_rank3_check.py
+python3 -B algorithms/squarefree_bundles.py
+python3 -B algorithms/squarefree_bundles_check.py
 # Optional independent comparison with nauty on PATH
-python3 -B Applications/QuantumChannels/algorithms/squarefree_nauty_check.py
+python3 -B algorithms/squarefree_nauty_check.py
 ```
 
 The run includes the empty graph, one vertex and a single edge.
@@ -712,7 +712,7 @@ For orders eleven and twelve install nauty with `geng`, `genbg` and
 `labelg` on PATH (the prefix `nauty-` is also accepted). Then run
 
 ```sh
-cd Applications/QuantumChannels/algorithms
+cd algorithms
 g++ -std=c++17 -O3 -fsanitize=signed-integer-overflow -fno-sanitize-recover=all \
     squarefree_blocks.cpp -o /tmp/squarefree_blocks
 python3 -B squarefree_blocks.py /tmp/squarefree_blocks

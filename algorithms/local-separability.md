@@ -228,7 +228,7 @@ supports follows from strict deletion and positive coherences.
 ### Joining at one site
 
 The diagonal neighborhood property also survives a join at one site $v$.
-At a positive threshold the [capacities](../../Networks/algorithms/separator-budget.md)
+At a positive threshold the [capacities](separator-budget.md)
 of the two pieces multiply to $t_v$. The join passes and cannot be
 increased at $v$, since the all-minus sum has strictly negative slope.
 Use the two capacities as local coherences. Both are positive, and

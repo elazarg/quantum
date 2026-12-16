@@ -285,4 +285,4 @@ cube with a vertex deleted. For their induced graphs with both colours
 of size at least six and total size at least thirteen, all 1,737
 distinct labelled encodings pass the integer verifier. Fourteen
 require additional columns in this search. All other induced graphs
-follow from [Result 49](../../../RESULTS.md#result-49).
+follow from [Result 49](../RESULTS.md#result-49).

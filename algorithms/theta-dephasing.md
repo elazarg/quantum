@@ -338,5 +338,5 @@ the [shared-edge argument](fused-rings.md).
 [Tests](theta_dephasing_check.py)
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/theta_dephasing_check.py
+python3 -B algorithms/theta_dephasing_check.py
 ```

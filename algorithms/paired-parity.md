@@ -241,5 +241,5 @@ $r=40991/90079$. Of 2,048 cuts up to complementation, only the
 colour cut has zeros, exactly 32.
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/paired_parity_check.py
+python3 -B algorithms/paired_parity_check.py
 ```

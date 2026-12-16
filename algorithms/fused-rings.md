@@ -353,7 +353,7 @@ relative to all later work has not been established.
 [Independent checks](fused_rings_check.py)
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/fused_rings_check.py
+python3 -B algorithms/fused_rings_check.py
 ```
 
 `profile` takes lists of internal coherences only. Its result tests

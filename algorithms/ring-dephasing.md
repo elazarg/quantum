@@ -308,7 +308,7 @@ operations in total.
 
 For [two squares sharing an edge](domino-dephasing.md), a different
 expansion makes the entire domino an admissible block. The
-[general product rule](../../Networks/algorithms/separator-budget.md)
+[general product rule](separator-budget.md)
 also allows nonzero complex pair blocks in the same tree.
 
 ## One pass for an arbitrary crossing graph
@@ -365,8 +365,8 @@ open.
 [Ring and cactus solver](ring_dephasing.py) · [General PPT solver](graph_ppt.py)
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/ring_dephasing_check.py
-python3 -B Applications/QuantumChannels/algorithms/graph_ppt_check.py
+python3 -B algorithms/ring_dephasing_check.py
+python3 -B algorithms/graph_ppt_check.py
 ```
 
 The checks use exact rational arithmetic. For small rings they

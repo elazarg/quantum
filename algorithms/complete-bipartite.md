@@ -187,5 +187,5 @@ The partial-transpose spectrum uses
 [Tests](complete_bipartite_check.py)
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/complete_bipartite_check.py
+python3 -B algorithms/complete_bipartite_check.py
 ```

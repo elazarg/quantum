@@ -309,5 +309,5 @@ The checker also compares all 280 cases with direct division of
 the matrices on a two-vertex exterior at rational coherences.
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/edge_copy_check.py
+python3 -B algorithms/edge_copy_check.py
 ```

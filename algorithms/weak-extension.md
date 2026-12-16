@@ -411,5 +411,5 @@ connected. The run checks 56,872 polynomials and 95,048 minimal
 path terms. Run with assertions enabled.
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/weak_extension_check.py
+python3 -B algorithms/weak_extension_check.py
 ```

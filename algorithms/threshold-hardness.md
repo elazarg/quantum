@@ -475,4 +475,4 @@ and decode independent-set counts from exact ratios for every labelled
 graph on two through four vertices (74 graphs). They do not run
 the full nested reduction on large inputs.
 
-`python3 -B Applications/QuantumChannels/algorithms/threshold_hardness_check.py`
+`python3 -B algorithms/threshold_hardness_check.py`

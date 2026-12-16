@@ -188,5 +188,5 @@ in (2), the singular equation and all 252,224 Pauli coefficients
 against direct expansion, using the [rank-one circuits](rank_one.py).
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/physical_substitution_check.py
+python3 -B algorithms/physical_substitution_check.py
 ```

@@ -280,5 +280,5 @@ These scalar examples test the inequalities independently of
 whether a particular graph realizes them.
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/physical_twins_check.py
+python3 -B algorithms/physical_twins_check.py
 ```

@@ -138,7 +138,7 @@ and the implementation of a row using a physical parameter threshold.
 ## Checks
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/parity_recovery_check.py
+python3 -B algorithms/parity_recovery_check.py
 ```
 
 The checker simulates a capacity oracle by intersecting all affine

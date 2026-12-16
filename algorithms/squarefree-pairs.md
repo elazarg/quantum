@@ -9,7 +9,7 @@ same pair, all with different dephasing rates.
 flips, positivity under partial transpose on the terminals is
 equivalent to full separability. This also holds with paths deleted,
 pendant sites attached and blocks joined as in
-[Result 49](../../../RESULTS.md#result-49). Every induced graph
+[Result 49](../RESULTS.md#result-49). Every induced graph
 admits a nonnegative integer expansion of its
 [squarefree operator](squarefree.md) in locally commuting Pauli
 columns. Testing and sampling a product preparation take linear

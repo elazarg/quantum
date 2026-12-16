@@ -143,7 +143,7 @@ for full separability uses [the neighborhood theorem](local-separability.md).
 ## Checks
 
 ```sh
-OPENBLAS_NUM_THREADS=1 python3 -B Applications/QuantumChannels/algorithms/phase_response_check.py
+OPENBLAS_NUM_THREADS=1 python3 -B algorithms/phase_response_check.py
 ```
 
 [The check](phase_response_check.py) compares against exact subset

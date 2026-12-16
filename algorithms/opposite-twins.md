@@ -261,5 +261,5 @@ In 3,423 cases the full-diagonal upper bound exceeds two and
 the correction in (4) is positive.
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/opposite_twins_check.py
+python3 -B algorithms/opposite_twins_check.py
 ```

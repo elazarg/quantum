@@ -203,7 +203,7 @@ formalization. Run the [checker](edge_replacement_check.py) with
 SciPy installed and assertions enabled.
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/edge_replacement_check.py
+python3 -B algorithms/edge_replacement_check.py
 ```
 
 The run verified 767 cases, with 16, 144, 1,357, 15,541

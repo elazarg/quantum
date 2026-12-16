@@ -1,23 +1,17 @@
 """Exact separability for dephased forests of edge, ring and domino blocks."""
 
-import sys
 from collections.abc import Iterable, Sequence
 from fractions import Fraction
 from math import isfinite, prod
-from pathlib import Path
 
 if __package__:
     from .domino_dephasing import EDGES as DOMINO_EDGES
     from .forest_dephasing import Edge, capacity
+    from .separator_budget import fold
 else:
     from domino_dephasing import EDGES as DOMINO_EDGES
     from forest_dephasing import Edge, capacity
-
-_NETWORKS = Path(__file__).resolve().parents[2] / "Networks" / "algorithms"
-if str(_NETWORKS) not in sys.path:
-    sys.path.insert(0, str(_NETWORKS))
-
-from separator_budget import fold
+    from separator_budget import fold
 
 
 _Matrix = tuple[Fraction, Fraction, Fraction, Fraction]

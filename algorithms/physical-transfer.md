@@ -324,5 +324,5 @@ component construction. A separate calculation compares both signs
 of each coefficient in the induced basis when a contact is fixed.
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/physical_transfer_check.py
+python3 -B algorithms/physical_transfer_check.py
 ```

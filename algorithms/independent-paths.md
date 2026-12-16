@@ -242,5 +242,5 @@ checks coverage of the sixteen selections and reconstructs
 all 46,080 coefficients.
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/independent_path_check.py
+python3 -B algorithms/independent_path_check.py
 ```

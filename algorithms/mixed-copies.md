@@ -195,5 +195,5 @@ the two allocations with the derivatives of $L$ and tests the
 coefficient signs and the equality of the two identity costs.
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/mixed_copies_check.py
+python3 -B algorithms/mixed_copies_check.py
 ```

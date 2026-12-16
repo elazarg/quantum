@@ -141,5 +141,5 @@ compares the contact multipliers and the two-copy expansion against
 direct reciprocals, and checks both orbit counts.
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/pair_doubling_check.py
+python3 -B algorithms/pair_doubling_check.py
 ```

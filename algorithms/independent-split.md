@@ -331,5 +331,5 @@ and the strict separation in the four-leaf example. It covers
 7,008 interpolation coefficients, 1,984 erasures and 2,432 splits.
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/independent_split_check.py
+python3 -B algorithms/independent_split_check.py
 ```

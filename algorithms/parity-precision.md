@@ -131,8 +131,8 @@ from the cost of exact rational arithmetic.
 ## Checks
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/parity_precision_check.py
-python3 -B Applications/QuantumChannels/algorithms/parity_recovery_check.py
+python3 -B algorithms/parity_precision_check.py
+python3 -B algorithms/parity_recovery_check.py
 ```
 
 The first check uses the two extreme error signs, forced sites,

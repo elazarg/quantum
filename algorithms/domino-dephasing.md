@@ -155,8 +155,8 @@ coefficient identities, not the implication from PPT over the continuum.
 [Expansion](domino_dephasing.py) · [Joined blocks](ring_dephasing.py)
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/domino_dephasing_check.py
-python3 -B Applications/QuantumChannels/algorithms/ring_dephasing_check.py
+python3 -B algorithms/domino_dephasing_check.py
+python3 -B algorithms/ring_dephasing_check.py
 ```
 
 The first check tests local Pauli compatibility at every support and

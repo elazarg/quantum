@@ -123,7 +123,7 @@ The argument is a written proof by Codex without Lean verification.
 [Exact sampler](parallel_sampler.py) · [Tests](parallel_sampler_check.py)
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/parallel_sampler_check.py
+python3 -B algorithms/parallel_sampler_check.py
 ```
 
 The checker compares every prefix mass on small inputs with the

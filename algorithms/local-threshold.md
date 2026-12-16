@@ -251,6 +251,6 @@ and signed corners. [Tree tests](tree_window_check.py) verify complete
 product expansions, uniform intervals and the tree-ball premise.
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/local_threshold_check.py
-python3 -B Applications/QuantumChannels/algorithms/tree_window_check.py
+python3 -B algorithms/local_threshold_check.py
+python3 -B algorithms/tree_window_check.py
 ```

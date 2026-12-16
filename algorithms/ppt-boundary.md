@@ -12,7 +12,7 @@ agree, but the joint cost of retaining coherence differs.
 
 We give an exact description of what has to be remembered at any
 number of terminals. Its counterpart for
-[assigning integer factors](../../Networks/algorithms/token-boundary.md)
+[assigning integer factors](https://github.com/elazarg/multitubes/blob/main/Applications/Networks/algorithms/token-boundary.md)
 has the same number of entries and a different composition rule.
 
 For two terminals the [comparison theorem](terminal-comparison.md)
@@ -221,7 +221,7 @@ Only the PPT acceptance region is observed here.
 [Exact tables and elimination](ppt_boundary.py) · [Tests](ppt_boundary_check.py)
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/ppt_boundary_check.py
+python3 -B algorithms/ppt_boundary_check.py
 ```
 
 The checker compares elimination in several orders with exhaustive

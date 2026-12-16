@@ -501,5 +501,5 @@ of the zero hyperplanes. The existence of separable bases is
 proved separately above.
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/nested_threshold_check.py
+python3 -B algorithms/nested_threshold_check.py
 ```

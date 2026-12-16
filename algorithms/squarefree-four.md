@@ -9,7 +9,7 @@ the left is equivalent to full separability. The [squarefree operator](squarefre
 of every induced subgraph has a nonnegative integer expansion in locally
 commuting Pauli columns. This proves the colour test, gives a linear
 arithmetic sampler and extends to graphs assembled at cut vertices
-as in [Result 49](../../../RESULTS.md#result-49).
+as in [Result 49](../RESULTS.md#result-49).
 
 **Cut consequence.** In an arbitrary graph state with the same noise,
 PPT on any cut with at most four sites on one side is equivalent to

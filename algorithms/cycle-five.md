@@ -51,7 +51,7 @@ that the orbits are disjoint and account for every labelled
 input. Build the verifier with space for 18 vertices.
 
 ```sh
-cd Applications/QuantumChannels/algorithms
+cd algorithms
 g++ -std=c++17 -O3 -Wall -Wextra -Werror -DRANK_FIVE \
     -fsanitize=signed-integer-overflow -fno-sanitize-recover=all \
     squarefree_blocks.cpp -o /tmp/five_blocks

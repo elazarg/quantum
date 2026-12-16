@@ -426,7 +426,7 @@ that makes the union connected. It checks the scalar calculation,
 independently of the product-state projection arguments.
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/multiple_threshold_check.py
+python3 -B algorithms/multiple_threshold_check.py
 ```
 
 The run gives 49,742 connected cases, 1,217,000 weights and

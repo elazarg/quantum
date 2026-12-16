@@ -163,7 +163,7 @@ The transform is ordinary Boolean Fourier analysis.
 ## Checks
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/parity_profile_check.py
+python3 -B algorithms/parity_profile_check.py
 ```
 
 The tests compare support to binary row spaces, canonical ratios to

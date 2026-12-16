@@ -24,7 +24,7 @@ For any nonzero count table $F$ the positive square-root encoding
 has amplitudes $\sqrt{F(x)/\sum F}$. Across any cut this pure state
 is a product exactly when the table factors. Indeed, a product state
 has product probabilities, and conversely positive square roots
-preserve a product. Thus [the finest independent partition](../../../RESULTS.md#result-32)
+preserve a product. Thus [the finest independent partition](https://github.com/elazarg/multitubes/blob/main/RESULTS.md#result-32)
 also describes this particular pure state.
 
 That choice of amplitudes is extra information. Uniformly sampling
@@ -305,7 +305,7 @@ for the generalization has not been established.
 ## Formalization
 
 `QuantumTransport.QubitDephasing.dephaseZ_apply` in
-[QubitDephasing](../QuantumTransport/QubitDephasing.lean) verifies the
+[QubitDephasing](https://github.com/elazarg/multitubes/blob/main/Applications/QuantumChannels/QuantumTransport/QubitDephasing.lean) verifies the
 single-qubit complete dephasing operation. The forest theorem is a
 written proof using the two-qubit PPT criterion. It is not checked in Lean.
 
@@ -324,5 +324,5 @@ The check also compares the scaled lengths with the predicted limiting
 constant for four interactions.
 
 ```sh
-OPENBLAS_NUM_THREADS=1 python3 -B Applications/QuantumChannels/algorithms/forest_dephasing_check.py
+OPENBLAS_NUM_THREADS=1 python3 -B algorithms/forest_dephasing_check.py
 ```

@@ -9,7 +9,7 @@ in locally commuting Pauli columns, using a single basis on all induced
 supports. Consequently the colour partial transpose decides full
 separability under independent dephasing.
 
-This proves two cases of [Result 49](../../../RESULTS.md#result-49) of
+This proves two cases of [Result 49](../RESULTS.md#result-49) of
 unbounded cycle rank.
 
 * Every block with at most three vertices of degree above two.

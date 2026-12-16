@@ -111,7 +111,7 @@ on arbitrary bipartite graphs.
 [Solver](rank_ppt.py) · [Tests](rank_ppt_check.py)
 
 ```sh
-python3 -B Applications/QuantumChannels/algorithms/rank_ppt_check.py
+python3 -B algorithms/rank_ppt_check.py
 ```
 
 The optional tree consists of nested ordered pairs with vertex indices
