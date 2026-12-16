@@ -3,7 +3,8 @@
 **When does a noisy graph state become a mixture of product states?**
 Start every qubit in $|+\rangle$, apply a controlled-Z gate along every
 edge and flip each qubit's phase independently with probability $p_i$.
-This multiplies its off-diagonal entries by $t_i=1-2p_i$.
+For site $i$, each matrix element between strings differing there
+acquires a factor $t_i=1-2p_i$.
 
 For a **specified cut**, the answer is exact. The state is separable
 across that cut if and only if its partial transpose there is positive
@@ -18,7 +19,7 @@ one side entangled with each other.
 
 ## Where to start
 
-* [Manuscripts and research questions](RESEARCH.md#manuscripts) lists the
+* The [manuscript guide](RESEARCH.md#manuscripts) lists the
   fourteen Quantum papers in the shared Overleaf project. Start with
   `thermal-brief.tex` for the conjecture or `thermal-cut.tex` for the cut proof.
 * [The results index](RESULTS.md) links individual claims to proofs and
@@ -31,11 +32,14 @@ one side entangled with each other.
   establish against arbitrary separable sources.
 * [Equatorial correlations](RESULTS.md#result-226) asks how closely a
   separable source orthogonal to a target can match its measurement data.
-* [Results from related projects](SIBLINGS.md) connects measurement records,
+* [Three related open problems](algorithms/quantum-open-problems.md) concern
+  stabilizer purity, entropy and white-noise robustness.
+* [Results from related projects](SIBLINGS.md) connect measurement records,
   tensor networks, graph states and other quantum problems.
 
 ## Reproducing checks
 
+See the [algorithm guide](algorithms/README.md) for a route through the proofs.
 Run these examples from the repository root with Python 3.11 or later.
 All three use the standard library.
 
